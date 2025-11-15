@@ -1,0 +1,93 @@
+/* General Styles */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+header {
+    background-color: #333;
+    color: #fff;
+}
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 20px;
+}
+nav .nav-links {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+nav .nav-links li a {
+    color: #fff;
+    text-decoration: none;
+}
+nav .nav-links li a.active {
+    font-weight: bold;
+    text-decoration: underline;
+}
+#menu-toggle {
+    display: none;
+    font-size: 24px;
+    background: none;
+    border: none;
+    color: white;
+}
+
+/* Hero Section */
+.hero {
+    text-align: center;
+    padding: 50px 20px;
+}
+.box {
+    width: 100px;
+    height: 100px;
+    background-color: #ff5733;
+    margin: 20px auto;
+    transition: transform 0.5s;
+}
+
+/* Contact Form */
+.contact-form {
+    max-width: 500px;
+    margin: 50px auto;
+    padding: 20px;
+    border: 1px solid #ccc;
+    border-radius: 10px;
+}
+.contact-form label {
+    display: block;
+    margin-top: 10px;
+}
+.contact-form input, .contact-form textarea {
+    width: 100%;
+    padding: 8px;
+    margin-top: 5px;
+}
+.contact-form button {
+    margin-top: 15px;
+    padding: 10px 20px;
+}
+
+/* Footer */
+footer {
+    background-color: #333;
+    color: #fff;
+    text-align: center;
+    padding: 10px;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    nav .nav-links {
+        display: none;
+        flex-direction: column;
+        gap: 10px;
+        background-color: #333;
+        padding: 10px;
+    }
+    #menu-toggle {
+        display: block;
+    }
+}
